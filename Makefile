@@ -9,7 +9,7 @@ DEPFLAGS = -MT $@ -MMD -MP -MF $(DEPDIR)/$*.d
 MPI_LINKFLAGS := $(shell mpicc -showme:link)
 
 CC        := mpicc
-CFLAGS    := -O2 -g -ffast-math -I./ -I./cgapsio -I./cscheme -std=c90
+CFLAGS    := -O2 -g -ffast-math -I./ -I./cgapsio -I./cscheme -std=gnu99
 LD        := mpicc
 LDFLAGS   := -lm -fopenmp #-lcudart -lcuda
 AR        := ar
