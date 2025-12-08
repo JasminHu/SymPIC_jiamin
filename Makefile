@@ -75,10 +75,11 @@ include $(wildcard $(DEPFILES))
 
 $(DIRS_PREV):
 	$(MAKE) -C $@
+
 $(DIRS):
 	$(MAKE) -C $@
 
-.PHONY: $(DIRS)
+.PHONY: $(DIRS) $(DIRS_PREV)
 
 clean:
 	-rm -f *.o sympic
