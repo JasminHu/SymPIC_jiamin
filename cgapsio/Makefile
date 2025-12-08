@@ -1,5 +1,5 @@
 CC      := mpicc
-CFLAGS  := -O2 -fPIC -Wno-implicit-function-declaration
+CFLAGS  := -O2 -fPIC -std=c89
 AR      := ar
 ARFLAGS := rcs
 
