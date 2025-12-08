@@ -73,6 +73,8 @@ $(DEPFILES):
 
 include $(wildcard $(DEPFILES))
 
+$(DIRS_PREV):
+	$(MAKE) -C $@
 $(DIRS):
 	$(MAKE) -C $@
 
