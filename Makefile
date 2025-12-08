@@ -17,7 +17,8 @@ ARFLAG    := rcs
 
 SOURCES = space_filling_curve.c init_adjoint_relation.c split_shell.c init_field3d_mpi.c genrand.c init_particle.c init_implicit_particle.c sort_particle.c checkpoint.c run_particle.c run_particle_call_fun.c pass_xyzzyx.c hydroAshell.c dmshell.c mpifields.c nonlinear_jfnk.c call_curl_kernel.c blas_shell.c field_sync_h2d_d2h.c sync_fields.c smalllib.c mpi_fieldio.c seqfields.c main.c user_defined_particle_distribution.c
 
-DIRS = smallmpi cgapsio cscheme c_ openmp_ #can add cuda_ swmc_ ... here
+DIRS_PREV = smallmpi cgapsio cscheme 
+DIRS = c_ openmp_ #can add cuda_ swmc_ ... here
 
 HEADERS = $(patsubst %.c,%.h,$(SOURCES))
 
@@ -28,6 +29,7 @@ OBJS = $(patsubst %.c,%.o,$(SOURCES)) cfgcst.o
 EXTRA_LIBS = cgapsio/libcgapsio.a cscheme/libcscheme.a smallmpi/libsmallmpi.a c_yeefdtd.a openmp_yeefdtd.a #swmc_yeefdtd.a cuda_yeefdtd.a
 
 all: sympic
+all_dirs_prev: $(DIRS_PREV)
 all_dirs: $(DIRS)
 all_headers: $(SOURCES) $(HEADERS)
 
