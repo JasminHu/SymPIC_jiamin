@@ -10,9 +10,9 @@ libcgapsio.a: cgapsio.o
 
 cgapsio.o: cgapsio.c cgapsio.h
 	$(CC) $(CFLAGS) -Dcgapsio_MAIN_PROC $< -c
-gapsio2to0: main2.c
+gapsio2to0: main2.c libcgapsio.a
 	$(CC) $(CFLAGS) $< libcgapsio.a -o gapsio2to0
-gapsio1to0: main.c
+gapsio1to0: main.c libcgapsio.a
 	$(CC) $(CFLAGS) $< libcgapsio.a -o gapsio1to0
 
 clean:
