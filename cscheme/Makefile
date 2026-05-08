@@ -1,4 +1,4 @@
-CC      := clang
+CC      := gcc
 CFLAGS  := -O2 -fPIC
 AR      := ar
 ARFLAGS := rcs

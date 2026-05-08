@@ -9,16 +9,16 @@ DEPFLAGS = -MT $@ -MMD -MP -MF $(DEPDIR)/$*.d
 MPI_LINKFLAGS := $(shell mpicc -showme:link)
 
 CC        := mpicc
-CFLAGS    := -O2 -g -ffast-math -I./ -I./cgapsio -I./cscheme -std=gnu99 -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -Wno-int-conversion
+CFLAGS    := -O2 -g -ffast-math -I./ -I./cgapsio -I./cscheme -I/usr/local/cuda/include -std=gnu99 -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -Wno-int-conversion
 LD        := mpicc
-LDFLAGS   := -lm -fopenmp #-lcudart -lcuda
+LDFLAGS   := -lm -fopenmp -L/usr/local/cuda/lib64 -lcudart -lcuda -lstdc++
 AR        := ar
 ARFLAG    := rcs
 
 SOURCES = space_filling_curve.c init_adjoint_relation.c split_shell.c init_field3d_mpi.c genrand.c init_particle.c init_implicit_particle.c sort_particle.c checkpoint.c run_particle.c run_particle_call_fun.c pass_xyzzyx.c hydroAshell.c dmshell.c mpifields.c nonlinear_jfnk.c call_curl_kernel.c blas_shell.c field_sync_h2d_d2h.c sync_fields.c smalllib.c mpi_fieldio.c seqfields.c main.c user_defined_particle_distribution.c
 
 DIRS_PREV = smallmpi cgapsio cscheme 
-DIRS = c_ openmp_ #can add cuda_ swmc_ ... here
+DIRS = c_ openmp_ cuda_ #can add swmc_ ... here
 
 HEADERS = $(patsubst %.c,%.h,$(SOURCES))
 
@@ -26,7 +26,7 @@ HEADERS = $(patsubst %.c,%.h,$(SOURCES))
 
 OBJS = $(patsubst %.c,%.o,$(SOURCES)) cfgcst.o
 
-EXTRA_LIBS = cgapsio/libcgapsio.a cscheme/libcscheme.a smallmpi/libsmallmpi.a c_yeefdtd.a openmp_yeefdtd.a #swmc_yeefdtd.a cuda_yeefdtd.a
+EXTRA_LIBS = cgapsio/libcgapsio.a cscheme/libcscheme.a smallmpi/libsmallmpi.a c_yeefdtd.a openmp_yeefdtd.a cuda_yeefdtd.a #swmc_yeefdtd.a
 
 all: sympic
 all_dirs_prev: $(DIRS_PREV)

@@ -4,7 +4,7 @@
      (c_ C 1)
      (openmp_ OpenMP 1)
      ;(swmc_ SWMC 1)
-     ;(cuda_ CUDA 32)
+     (cuda_ CUDA 32)
      ;(opencl_ OpenCL 32)
      )
   )

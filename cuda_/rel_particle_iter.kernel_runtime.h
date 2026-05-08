@@ -1,0 +1,34 @@
+#include "pubdefs.h"
+
+int  cuda_relng_1st_init (cuda_pscmc_env *  pe ,cuda_relng_1st_struct *  kerstr );
+void  cuda_relng_1st_get_struct_len (size_t *  len );
+int  cuda_relng_1st_get_xlen ();
+int  cuda_relng_1st_get_num_compute_units (cuda_relng_1st_struct *  kerstr );
+int  cuda_relng_1st_exec (cuda_relng_1st_struct *  kerstr ,long  scmc_internal_g_xlen ,long  scmc_internal_g_ylen );
+int  cuda_relng_1st_scmc_set_parameter_inoutput (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_xyzw (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_cu_cache (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_cu_xyzw (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_xoffset (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_yoffset (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_zoffset (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_fieldE (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_fieldB (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_fieldB1 (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_FoutJ (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_XLEN (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_YLEN (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_ZLEN (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_ovlp (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_numvec (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_num_ele (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_grid_cache_len (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_cu_cache_length (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_DELTA_X (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_DELTA_Y (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_DELTA_Z (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_Mass0 (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_Charge0 (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_Deltat (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_Tori_X0 (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );
+int  cuda_relng_1st_scmc_set_parameter_Solve_Err (cuda_relng_1st_struct *  kerstr ,cuda_pscmc_mem *  pm );

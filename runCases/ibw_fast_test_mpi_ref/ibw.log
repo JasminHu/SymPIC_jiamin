@@ -1,0 +1,37 @@
+rank 1 init, pid=14919
+rank 2 init, pid=14920
+rank 0 init, pid=14918
+overlap=2
+rank 3 init, pid=14921
+info init_non_uni_particle_fmpi: spec=0
+info init_non_uni_particle_fmpi: spec=0
+info init_non_uni_particle_fmpi: spec=0
+info init_non_uni_particle_fmpi: spec=0
+tsave=0
+tsave=0
+tsave=0
+tsave=0
+outputing...done, time used=0.124601s
+step=0 time used=2.554047s, ips=0.391535, allips=0.391535
+step=1 time used=1.811568s, ips=0.552008, allips=0.458126
+step=2 time used=1.799910s, ips=0.555583, allips=0.486577
+step=3 time used=1.603994s, ips=0.623444, allips=0.514832
+outputing...done, time used=0.106406s
+step=4 time used=2.316027s, ips=0.431774, allips=0.495759
+step=5 time used=1.528016s, ips=0.654443, allips=0.516637
+step=6 time used=1.539975s, ips=0.649361, allips=0.532176
+step=7 time used=1.575976s, ips=0.634527, allips=0.543127
+outputing...done, time used=0.099968s
+step=8 time used=2.106116s, ips=0.474808, allips=0.534581
+step=9 time used=1.549895s, ips=0.645205, allips=0.543906
+step=10 time used=1.572018s, ips=0.636125, allips=0.551170
+step=11 time used=1.511972s, ips=0.661388, allips=0.558932
+outputing...done, time used=0.103845s
+step=12 time used=2.148006s, ips=0.465548, allips=0.550439
+step=13 time used=1.507997s, ips=0.663131, allips=0.557202
+step=14 time used=1.500667s, ips=0.666370, allips=0.563355
+step=15 time used=1.573488s, ips=0.635531, allips=0.567382
+outputing...done, time used=0.094508s
+step=16 time used=2.121844s, ips=0.471288, allips=0.560658
+task complete: ../sympic test.ss 
+Calling Finalize

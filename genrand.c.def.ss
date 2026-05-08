@@ -1,0 +1,1 @@
+((lost_cone_dist (int) (((double) mu) ((double) mu0) ((double) delta))) (maxwell_dist (double) (((double) ava) ((double) sig))) (rand01 (double) (((double) x0) ((double) x1))))()
